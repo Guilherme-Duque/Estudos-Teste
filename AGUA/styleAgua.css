@@ -1,0 +1,10 @@
+#meuContainer {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#agua {
+	width: 80%;
+	height: auto;
+}
